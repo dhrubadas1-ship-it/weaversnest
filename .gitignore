@@ -24,3 +24,5 @@ package-lock.json
 # Database / big files
 *.db
 *.sqlite
+netlify/
+package.json
