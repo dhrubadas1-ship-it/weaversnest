@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WeaversNest Eco-Tourism Project</title>
+  <meta name="description" content="Community, culture, and conservation near Nameri National Park" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-spot">
+        <img src="assets/images/logo.png" alt="WeaversNest logo">
+      </div>
+      <div class="title-block">
+        <h1>WeaversNest</h1>
+        <div class="tagline">Community, culture, and conservation near Nameri National Park</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO card with big logo + buttons -->
+    <section class="cards" style="margin-bottom:18px;">
+      <article class="card hero-card">
+        <div class="card-media">
+          <!-- Big hero logo -->
+          <img class="hero-logo" src="assets/images/logo.png" alt="WeaversNest hero logo">
+        </div>
+        <div class="card-content">
+          <h2>Plan your eco-stay and experiences</h2>
+          <p>Eco-homestays, weaving traditions, and guided experiences with local communities.</p>
+
+          <div class="actions">
+            <!-- Book Now -->
+            <button id="bookNow" class="btn">🧾 Book Now</button>
+
+            <!-- GPT link (blue button) -->
+            <a class="btn secondary"
+               href="https://chatgpt.com/g/g-690236abe5148191b7c8ee572160f671-weaversnest-tourism-assistant"
+               target="_blank" rel="noopener">
+              Open – WeaversNest Tourism Assistant
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Feature cards with photos -->
+    <section class="cards">
+      <article class="card">
+        <div class="card-media">
+          <img src="assets/images/photo-a.jpg" alt="Weaving scene and homestay ambience">
+        </div>
+        <div class="card-content">
+          <h2>Craft &amp; Culture</h2>
+          <p>Colors, textures, and stories from local weaving communities.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="assets/images/photo-c.jpg" alt="Green landscape and riverside">
+        </div>
+        <div class="card-content">
+          <h2>Nature Trails</h2>
+          <p>Guided experiences near forests and rivers around Nameri.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="assets/images/photo-d.jpg" alt="Homestay exterior in the evening">
+        </div>
+        <div class="card-content">
+          <h2>Homestays</h2>
+          <p>Simple, cozy, and community-run hospitality.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media">
+          <img src="assets/images/photo-e.jpg" alt="Local cuisine served on traditional plates">
+        </div>
+        <div class="card-content">
+          <h2>Local Food</h2>
+          <p>Seasonal, homely, and authentic meals.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+      <h2>Our Partners</h2>
+      <p class="sub">Working together for eco-tourism and conservation.</p>
+
+      <div class="partner-grid">
+        <figure class="partner-card">
+          <img src="assets/images/thepostcardhotel_logo.png"
+               alt="Partner: The Postcard Hotel logo" loading="lazy">
+        </figure>
+
+        <figure class="partner-card">
+          <img src="assets/images/wild_mahseer_logo.png"
+               alt="Partner: Wild Mahseer logo" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    © <span id="year"></span> WeaversNest Eco Project • Built with community spirit
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Book Now button
+    document.getElementById('bookNow').addEventListener('click', () => {
+      window.open(
+        "https://docs.google.com/forms/d/e/1FAIpQLScU0QK_QSIR3etRJDKjnxUHB8Un0VEzdcKyiNjO2RADOcFBBQ/viewform?usp=header",
+        "_blank",
+        "noopener"
+      );
+    });
+
+    // ✅ Auto-open the Google Form on page load
+    window.addEventListener("load", () => {
+      window.open(
+        "https://docs.google.com/forms/d/e/1FAIpQLScU0QK_QSIR3etRJDKjnxUHB8Un0VEzdcKyiNjO2RADOcFBBQ/viewform?usp=header",
+        "_blank",
+        "noopener"
+      );
+    });
+  </script>
+</body>
+</html>

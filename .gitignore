@@ -1,0 +1,26 @@
+﻿# Node / build
+node_modules/
+dist/
+build/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Env / logs
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Netlify local folder
+.netlify/
+
+# Package lock (optional to ignore)
+package-lock.json
+
+# Database / big files
+*.db
+*.sqlite
